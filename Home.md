@@ -1,6 +1,6 @@
 En la Wiki llamado Ética agregar el siguiente contenido:
 
-1. Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente 
+Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente 
 1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
 1. Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software
 1. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.
